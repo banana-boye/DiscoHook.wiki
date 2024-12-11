@@ -65,7 +65,7 @@ Send message with content only
 local message = webhook:sendMessage("Hello world")
 print(message) --> a message ID (integer)
 ```
-Send message with embed only, [More about DiscoHook embeds]()
+Send message with embed only, see [supported embed attributes](https://discord.com/developers/docs/resources/message#message-object-message-structure) for help
 ```lua
 local message = webhook:sendMessage(nil, {title = "My embed", description = "A description"})
 print(message) --> a message ID (integer)
@@ -139,6 +139,7 @@ print(webhook:getMessage(messageId)) --> A table with all info from the message.
 ```
 
 ### Supported embed attributes:
+See [Discord's documentation on embed objects](https://discord.com/developers/docs/resources/message#message-object-message-structure) for more info
 `title`: string
 `description`: string
 `url`: string
