@@ -108,7 +108,7 @@ print(success) --> true or an error message
 ```
 
 ### `.editMessage`
-Sends a message and automatically updates the lastMessage attribute and messages table
+Edits message, defaults to last message
 
 **Parameters**
 1. `self`: The webhook class
@@ -123,7 +123,7 @@ Sends a message and automatically updates the lastMessage attribute and messages
 Inherits from `.sendMessage`, same usage, leaving either messageContent or embedContent as nil removes it from the message, workarounds for keeping content would be to simply use the same string as the sent (either with getMessage or by saving the original) and for embed the same
 
 ### `.getMessage`
-Sends a message and automatically updates the lastMessage attribute and messages table
+Returns the nessage data, see [discord message documentation](https://discord.com/developers/docs/resources/message#message-object)
 
 **Parameters**
 1. `self`: The webhook class
@@ -133,7 +133,7 @@ Sends a message and automatically updates the lastMessage attribute and messages
 1. The sent message info as a table
 
 **Usage**
-Get message data from Id see [the discord docs](https://discord.com/developers/docs/resources/message#message-object-message-structure) on more info of what is given
+Get message data from Id see [the discord docs](https://discord.com/developers/docs/resources/message#message-object-message-structure) on more info of what is given, defaults to last message
 ```lua
 print(webhook:getMessage(messageId)) --> A table with all info from the message.
 ```
